@@ -24,6 +24,8 @@ int main() {
       for (size_t i = 0; i < history.size(); ++i) {
         cout << i + 1 << ": " << history[i] << endl;
       }
+    } else if (cm.substr(0,1) == "q") {
+      return 0;
     } else if (cm.substr(0, 3) == "use") {
       try {
         int n = stoi(cm.substr(4)) - 1;
